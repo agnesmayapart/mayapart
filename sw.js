@@ -1,4 +1,4 @@
-const CACHE = "mayapart-v0.2";
+const CACHE = "mayapart-v0.3";
 const FILES = [
   "./",
   "./index.html",
